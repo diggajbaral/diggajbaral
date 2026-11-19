@@ -1,0 +1,242 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  outline: none;
+  box-sizing: border-box;
+  font-optical-sizing: auto;
+  font-family: "Inter", sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --gutterX: 1.5rem;
+  --gutterY: 0;
+}
+
+button,
+input {
+  font-size: 16px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: 100%;
+  padding-right: calc(var(--gutterX) * 0.5);
+  padding-left: calc(var(--gutterX) * 0.5);
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media (min-width: 576px) {
+  .container {
+    max-width: 540px;
+  }
+}
+@media (min-width: 768px) {
+  .container {
+    max-width: 720px;
+  }
+}
+@media (min-width: 992px) {
+  .container {
+    max-width: 960px;
+  }
+}
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1140px;
+  }
+}
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: calc(-1 * var(--gutterY));
+  margin-right: calc(-0.5 * var(--gutterX));
+  margin-left: calc(-0.5 * var(--gutterX));
+}
+
+.row > * {
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 100%;
+  padding-right: calc(var(--gutterX) * 0.5);
+  padding-left: calc(var(--gutterX) * 0.5);
+  margin-top: var(--gutterY);
+}
+
+[class^=col-lg-] {
+  width: 100%;
+}
+
+@media (min-width: 992px) {
+  .col-lg-1 {
+    flex: 0 0 auto;
+    width: 8.33333333%;
+  }
+  .col-lg-2 {
+    flex: 0 0 auto;
+    width: 16.66666667%;
+  }
+  .col-lg-3 {
+    flex: 0 0 auto;
+    width: 25%;
+  }
+  .col-lg-4 {
+    flex: 0 0 auto;
+    width: 33.33333333%;
+  }
+  .col-lg-5 {
+    flex: 0 0 auto;
+    width: 41.66666667%;
+  }
+  .col-lg-6 {
+    flex: 0 0 auto;
+    width: 50%;
+  }
+  .col-lg-7 {
+    flex: 0 0 auto;
+    width: 58.33333333%;
+  }
+  .col-lg-8 {
+    flex: 0 0 auto;
+    width: 66.66666667%;
+  }
+  .col-lg-9 {
+    flex: 0 0 auto;
+    width: 75%;
+  }
+  .col-lg-10 {
+    flex: 0 0 auto;
+    width: 83.33333333%;
+  }
+  .col-lg-11 {
+    flex: 0 0 auto;
+    width: 91.66666667%;
+  }
+  .col-lg-12 {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+}
+main {
+  margin: 32px 0;
+}
+main .container .row .profile {
+  gap: 20px;
+  display: flex;
+  flex-wrap: wrap;
+}
+main .container .row .profile figure img {
+  width: 200px;
+  border-radius: 8px;
+  aspect-ratio: 1/1;
+  background-color: #EDEFF3;
+}
+main .container .row .profile p {
+  margin-top: 12px;
+}
+main .container .row .profile .socials {
+  gap: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 12px;
+  align-items: center;
+}
+main .container .row .profile .socials a {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000;
+  border-radius: 8px;
+  background-color: #edeff3;
+}
+main .container .row .profile .actions {
+  gap: 12px;
+  display: flex;
+  margin-top: 16px;
+  align-items: center;
+}
+main .container .row .profile .actions span {
+  color: #64748b;
+}
+main .container .row .profile .actions a {
+  color: #5268b5;
+}
+main .container .row .profile .actions a:hover {
+  text-decoration: underline;
+}
+main .container .row .description {
+  margin-top: 18px;
+}
+main .container .row .description p {
+  margin-top: 12px;
+}
+main .container .row .description a {
+  color: #5268b5;
+}
+main .container .row .description a:hover {
+  text-decoration: underline;
+}
+main .container .row .description h1,
+main .container .row .description h2,
+main .container .row .description h3,
+main .container .row .description h4,
+main .container .row .description h5,
+main .container .row .description h6 {
+  margin-top: 18px;
+}
+main .container .row .description ul {
+  margin-top: 12px;
+  padding-left: 18px;
+}
+main .container .row .description ul li {
+  margin-bottom: 12px;
+}
+main .container .row .description ul li:last-child {
+  margin-bottom: 0;
+}
+main .container .row .others {
+  gap: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+main .container .row .others div {
+  min-width: 0;
+  flex: 1 1 150px;
+}
+main .container .row .others div p {
+  margin-top: 6px;
+}
+main .container .row .others div span {
+  color: #64748b;
+  font-size: 13.5px;
+}
+
+@media (max-width: 420px) {
+  main {
+    margin: 12px 0 32px;
+  }
+  main .container .row article .profile {
+    gap: 12px;
+  }
+  main .container .row article .profile figure img {
+    width: 100%;
+  }
+}

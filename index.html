@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="static/style.css">
+    <title>Diggaj Baral - Software Developer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+    <meta name="description" content="Diggaj Baral is a full-stack developer and founder in Bengaluru, building Aftermin, Idora and Compex Nepal with Django and React.">
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "ProfilePage",
+            "mainEntity": {
+                "@type": "Person",
+                "name": "Diggaj Baral",
+                "alternateName": "bolari",
+                "url": "https://diggaj.com.np/",
+                "image": "https://diggaj.com.np/media/avatar.webp",
+                "email": "mailto:mail@diggaj.com.np",
+                "jobTitle": "Full-Stack Developer and Founder",
+                "address": { "@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN" },
+                "knowsAbout": ["Django", "React", "Progressive Web Apps", "SEO"],
+                "worksFor": [
+                { "@type": "Organization", "name": "Aftermin", "url": "https://app.bmsit.ac.in" },
+                { "@type": "Organization", "name": "Compex Nepal", "url": "https://compexnepal.com" }
+                ],
+                "sameAs": [
+                "https://github.com/diggajbaral"
+                ]
+            }
+        }
+    </script>
+</head>
+
+
+
+<body>
+
+    <main>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-2"></div>
+                <article class="col-lg-8">
+                    <div class="profile">
+                        <figure>
+                            <img src="media/avatar.webp" alt="Diggaj Baral">
+                        </figure>
+                        <div>
+                            <h1>Diggaj Baral</h1>
+                            <p>Founder and CEO of Aftermin</p>
+                            <div class="socials">
+                                <a href="https://github.com/diggajbaral/" target="_blank"><i class="fa-brands fa-github-alt"></i></a>
+                            </div>
+                            <div class="actions">
+                                <a>View Resume</a>
+                                <span>|</span>
+                                <a>mail@diggaj.com.np</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="description">
+                        <p>I'm Diggaj Baral also-known-as <i>bolari</i>.</p>
+                        <h2>Initiatives</h2>
+                        <p>Few initiatives being led by me,</p>
+                        <ul>
+                            <li><strong>Idora</strong>, Building a personal-brand platform. Every user gets a shareable profile page, with SEO and structured data so profiles get found on Google.</li>
+                            <li><a href="https://app.bmsit.ac.in" target="_blank">Aftermin</a>, Built and run a campus app end to end. One installable platform for faculty and student info, with college-only access <i>"<a href="https://app.bmsit.ac.in/" target="_blank">app.bmsit.ac.in</a>"</i>.</li>
+                            <li><a href="https://compexnepal.com" target="_blank">Compex Scheme</a>, Grew a scholarship platform to #1 Google rankings, with steady organic traffic and a newsletter list.</li>
+                        </ul>
+                        <p>Other place to find me, <a href="https://maps.app.goo.gl/9YWzvyg4yRgNYidZA" target="_blank">Google Map</a>.</p>
+                    </div>
+                    <div class="others">
+                        <div>
+                            <span>Location</span>
+                            <p>Bengaluru, India</p>
+                        </div>
+                        <div>
+                            <span>Profession</span>
+                            <p>Software Developer</p>
+                        </div>
+                        <div>
+                            <span>Stack</span>
+                            <p>React JS & Django</p>
+                        </div>
+                    </div>
+                </article>
+                <div class="col-lg-2"></div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const darkMode = window.matchMedia('(prefers-color-scheme: dark)');
+
+        function setTheme() {
+            document.body.style.color = darkMode.matches ? '#fff' : '#100F0F';
+            document.body.style.backgroundColor = darkMode.matches ? '#100F0F' : '#fff';
+        }
+
+        setTheme();
+        darkMode.addEventListener('change', setTheme);
+    </script>
+
+</body>
+
+</html>
