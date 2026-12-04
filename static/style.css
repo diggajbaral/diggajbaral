@@ -1,4 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
 * {
   margin: 0;
   padding: 0;
@@ -41,26 +42,31 @@ a {
     max-width: 540px;
   }
 }
+
 @media (min-width: 768px) {
   .container {
     max-width: 720px;
   }
 }
+
 @media (min-width: 992px) {
   .container {
     max-width: 960px;
   }
 }
+
 @media (min-width: 1200px) {
   .container {
     max-width: 1140px;
   }
 }
+
 @media (min-width: 1400px) {
   .container {
     max-width: 1320px;
   }
 }
+
 .row {
   display: flex;
   flex-wrap: wrap;
@@ -69,7 +75,7 @@ a {
   margin-right: calc(-0.5 * var(--gutterX));
 }
 
-.row > * {
+.row>* {
   width: 100%;
   flex-shrink: 0;
   max-width: 100%;
@@ -83,107 +89,135 @@ a {
     flex: 0 0 auto;
     width: calc(1 * 100% / 12);
   }
+
   .col-lg-2 {
     flex: 0 0 auto;
     width: calc(2 * 100% / 12);
   }
+
   .col-lg-3 {
     flex: 0 0 auto;
     width: calc(3 * 100% / 12);
   }
+
   .col-lg-4 {
     flex: 0 0 auto;
     width: calc(4 * 100% / 12);
   }
+
   .col-lg-5 {
     flex: 0 0 auto;
     width: calc(5 * 100% / 12);
   }
+
   .col-lg-6 {
     flex: 0 0 auto;
     width: calc(6 * 100% / 12);
   }
+
   .col-lg-7 {
     flex: 0 0 auto;
     width: calc(7 * 100% / 12);
   }
+
   .col-lg-8 {
     flex: 0 0 auto;
     width: calc(8 * 100% / 12);
   }
+
   .col-lg-9 {
     flex: 0 0 auto;
     width: calc(9 * 100% / 12);
   }
+
   .col-lg-10 {
     flex: 0 0 auto;
     width: calc(10 * 100% / 12);
   }
+
   .col-lg-11 {
     flex: 0 0 auto;
     width: calc(11 * 100% / 12);
   }
+
   .col-lg-12 {
     flex: 0 0 auto;
     width: calc(12 * 100% / 12);
   }
+
   .offset-lg-1 {
     margin-left: calc(1 * 100% / 12);
   }
+
   .offset-lg-2 {
     margin-left: calc(2 * 100% / 12);
   }
+
   .offset-lg-3 {
     margin-left: calc(3 * 100% / 12);
   }
+
   .offset-lg-4 {
     margin-left: calc(4 * 100% / 12);
   }
+
   .offset-lg-5 {
     margin-left: calc(5 * 100% / 12);
   }
+
   .offset-lg-6 {
     margin-left: calc(6 * 100% / 12);
   }
+
   .offset-lg-7 {
     margin-left: calc(7 * 100% / 12);
   }
+
   .offset-lg-8 {
     margin-left: calc(8 * 100% / 12);
   }
+
   .offset-lg-9 {
     margin-left: calc(9 * 100% / 12);
   }
+
   .offset-lg-10 {
     margin-left: calc(10 * 100% / 12);
   }
+
   .offset-lg-11 {
     margin-left: calc(11 * 100% / 12);
   }
 }
+
 main {
   margin: 32px 0;
 }
+
 main .container .row header {
   gap: 20px;
   display: flex;
   flex-wrap: wrap;
 }
+
 main .container .row header img {
   width: 200px;
   flex-shrink: 0;
   -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   aspect-ratio: 1/1;
   border-radius: 8px;
   background-color: #EDEFF3;
 }
+
 main .container .row header h1 {
   color: #101828;
 }
+
 main .container .row header p {
   margin-top: 12px;
 }
+
 main .container .row header .socials {
   gap: 12px;
   display: flex;
@@ -191,6 +225,7 @@ main .container .row header .socials {
   margin-top: 12px;
   align-items: center;
 }
+
 main .container .row header .socials a {
   width: 30px;
   height: 30px;
@@ -200,11 +235,13 @@ main .container .row header .socials a {
   border-radius: 8px;
   background-color: #EDEFF3;
 }
+
 main .container .row header .socials a img {
   width: 20px;
   height: 20px;
   display: block;
 }
+
 main .container .row header .actions {
   gap: 12px;
   display: flex;
@@ -212,27 +249,35 @@ main .container .row header .actions {
   margin-top: 16px;
   align-items: center;
 }
+
 main .container .row header .actions span {
   color: #64748b;
 }
+
 main .container .row header .actions a {
   color: #5268b5;
 }
+
 main .container .row header .actions a:hover {
   text-decoration: underline;
 }
+
 main .container .row .description {
   margin-top: 18px;
 }
+
 main .container .row .description p {
   margin-top: 12px;
 }
+
 main .container .row .description a {
   color: #5268b5;
 }
+
 main .container .row .description a:hover {
   text-decoration: underline;
 }
+
 main .container .row .description h1,
 main .container .row .description h2,
 main .container .row .description h3,
@@ -241,30 +286,37 @@ main .container .row .description h5,
 main .container .row .description h6 {
   margin-top: 18px;
 }
+
 main .container .row .description ul {
   margin-top: 12px;
   padding-left: 18px;
 }
+
 main .container .row .description ul li {
   margin-bottom: 12px;
 }
+
 main .container .row .description ul li:last-child {
   margin-bottom: 0;
 }
+
 main .container .row dl {
   gap: 12px;
   display: flex;
   flex-wrap: wrap;
   margin-top: 24px;
 }
+
 main .container .row dl div {
   min-width: 0;
   flex: 1 1 150px;
 }
+
 main .container .row dl div dt {
   color: #64748b;
   font-size: 13.5px;
 }
+
 main .container .row dl div dd {
   margin-top: 3px;
 }
@@ -273,9 +325,11 @@ main .container .row dl div dd {
   main {
     margin: 12px 0 32px;
   }
+
   main .container .row article header {
     gap: 12px;
   }
+
   main .container .row article header img {
     width: 100%;
   }
