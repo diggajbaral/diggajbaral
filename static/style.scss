@@ -1,0 +1,260 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+$DarkColor: #101828;
+$TextColor: #64748b;
+$LinkColor: #5268b5;
+
+* {
+    margin: 0;
+    padding: 0;
+    outline: none;
+    box-sizing: border-box;
+    font-optical-sizing: auto;
+    font-family: "Inter", sans-serif;
+    -webkit-tap-highlight-color: transparent;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+button,
+input {
+    font-size: 16px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+:root {
+    --gutterY: 0;
+    --gutterX: 1.5rem;
+}
+
+.container {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: calc(var(--gutterX) * 0.5);
+    padding-right: calc(var(--gutterX) * 0.5);
+}
+
+@media (min-width: 576px) {
+    .container {
+        max-width: 540px;
+    }
+}
+
+@media (min-width: 768px) {
+    .container {
+        max-width: 720px;
+    }
+}
+
+@media (min-width: 992px) {
+    .container {
+        max-width: 960px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1140px;
+    }
+}
+
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1320px;
+    }
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: calc(-1 * var(--gutterY));
+    margin-left: calc(-0.5 * var(--gutterX));
+    margin-right: calc(-0.5 * var(--gutterX));
+}
+
+.row>* {
+    width: 100%;
+    flex-shrink: 0;
+    max-width: 100%;
+    margin-top: var(--gutterY);
+    padding-left: calc(var(--gutterX) * 0.5);
+    padding-right: calc(var(--gutterX) * 0.5);
+}
+
+@media (min-width: 992px) {
+    @for $i from 1 through 12 {
+        .col-lg-#{$i} {
+            flex: 0 0 auto;
+            width: calc(#{$i} * 100% / 12);
+        }
+    }
+
+    @for $i from 1 through 11 {
+        .offset-lg-#{$i} {
+            margin-left: calc(#{$i} * 100% / 12);
+        }
+    }
+}
+
+main {
+    margin: 32px 0;
+
+    .container {
+        .row {
+            header {
+                gap: 20px;
+                display: flex;
+                flex-wrap: wrap;
+
+                img {
+                    width: 200px;
+                    flex-shrink: 0;
+                    object-fit: cover;
+                    aspect-ratio: 1/1;
+                    border-radius: 8px;
+                    background-color: #EDEFF3;
+                }
+
+                h1 {
+                    color: $DarkColor;
+                }
+
+                p {
+                    margin-top: 12px;
+                }
+
+                .socials {
+                    gap: 12px;
+                    display: flex;
+                    flex-wrap: wrap;
+                    margin-top: 12px;
+                    align-items: center;
+
+                    a {
+                        width: 30px;
+                        height: 30px;
+
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
+                        border-radius: 8px;
+                        background-color: #EDEFF3;
+
+                        img {
+                            width: 20px;
+                            height: 20px;
+                            display: block;
+                        }
+                    }
+                }
+
+                .actions {
+                    gap: 12px;
+                    display: flex;
+                    flex-wrap: wrap;
+                    margin-top: 16px;
+                    align-items: center;
+
+                    span {
+                        color: $TextColor;
+                    }
+
+                    a {
+                        color: $LinkColor;
+
+                        &:hover {
+                            text-decoration: underline;
+                        }
+                    }
+                }
+            }
+
+            .description {
+                margin-top: 18px;
+
+                p {
+                    margin-top: 12px;
+                }
+
+                a {
+                    color: $LinkColor;
+
+                    &:hover {
+                        text-decoration: underline;
+                    }
+                }
+
+                h1,
+                h2,
+                h3,
+                h4,
+                h5,
+                h6 {
+                    margin-top: 18px;
+                }
+
+                ul {
+                    margin-top: 12px;
+                    padding-left: 18px;
+
+                    li {
+                        margin-bottom: 12px;
+
+                        &:last-child {
+                            margin-bottom: 0;
+                        }
+                    }
+                }
+            }
+
+            dl {
+                gap: 12px;
+                display: flex;
+                flex-wrap: wrap;
+                margin-top: 24px;
+
+                div {
+                    min-width: 0;
+                    flex: 1 1 150px;
+
+                    dt {
+                        color: $TextColor;
+                        font-size: 13.5px;
+                    }
+
+                    dd {
+                        margin-top: 3px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media(max-width: 420px) {
+    main {
+        margin: 12px 0 32px;
+
+        .container {
+            .row {
+                article {
+                    header {
+                        gap: 12px;
+
+                        img {
+                            width: 100%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
